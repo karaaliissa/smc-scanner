@@ -105,8 +105,8 @@
       "BTC/USDT \u2022 Flip confirmed: demand\u2192supply (close below 61288.02).",
       "BTC/USDT \u2022 Flip confirmed: demand\u2192supply (close below 59644.07)."
     ],
-    "last_hi_sweep_idx": 179,
-    "last_lo_sweep_idx": 541
+    "last_hi_sweep_idx": 175,
+    "last_lo_sweep_idx": 537
   },
   "ETH/USDT": {
     "last_bull_idm_idx": 595,
@@ -206,8 +206,8 @@
       "ETH/USDT \u2022 Flip confirmed: demand\u2192supply (close below 1894.84).",
       "ETH/USDT \u2022 Flip confirmed: demand\u2192supply (close below 1717.96)."
     ],
-    "last_hi_sweep_idx": 187,
-    "last_lo_sweep_idx": 541
+    "last_hi_sweep_idx": 183,
+    "last_lo_sweep_idx": 537
   },
   "SOL/USDT": {
     "last_bull_idm_idx": 595,
@@ -300,8 +300,8 @@
       "SOL/USDT \u2022 Flip confirmed: demand\u2192supply (close below 75.100).",
       "SOL/USDT \u2022 Flip confirmed: demand\u2192supply (close below 74.250)."
     ],
-    "last_hi_sweep_idx": 212,
-    "last_lo_sweep_idx": 541
+    "last_hi_sweep_idx": 208,
+    "last_lo_sweep_idx": 537
   },
   "SUI/USDT": {
     "last_bull_idm_idx": 595,
@@ -398,8 +398,8 @@
       "SUI/USDT \u2022 Flip confirmed: demand\u2192supply (close below 0.767000).",
       "SUI/USDT \u2022 Flip confirmed: demand\u2192supply (close below 0.705300)."
     ],
-    "last_hi_sweep_idx": 215,
-    "last_lo_sweep_idx": 541
+    "last_hi_sweep_idx": 211,
+    "last_lo_sweep_idx": 537
   },
   "DOGE/USDT": {
     "last_bull_idm_idx": 595,
@@ -478,8 +478,8 @@
       "DOGE/USDT \u2022 Flip confirmed: demand\u2192supply (close below 0.067870).",
       "DOGE/USDT \u2022 Flip confirmed: demand\u2192supply (close below 0.056750)."
     ],
-    "last_hi_sweep_idx": 181,
-    "last_lo_sweep_idx": 541
+    "last_hi_sweep_idx": 177,
+    "last_lo_sweep_idx": 537
   },
   "XRP/USDT": {
     "last_bull_idm_idx": 595,
@@ -579,8 +579,8 @@
       "XRP/USDT \u2022 Flip confirmed: demand\u2192supply (close below 1.011).",
       "XRP/USDT \u2022 Flip confirmed: demand\u2192supply (close below 0.955600)."
     ],
-    "last_hi_sweep_idx": 187,
-    "last_lo_sweep_idx": 541
+    "last_hi_sweep_idx": 183,
+    "last_lo_sweep_idx": 537
   },
   "DOT/USDT": {
     "last_bull_idm_idx": 595,
@@ -670,7 +670,7 @@
       "DOT/USDT \u2022 Flip confirmed: demand\u2192supply (close below 0.785000).",
       "DOT/USDT \u2022 Flip confirmed: demand\u2192supply (close below 0.651000)."
     ],
-    "last_hi_sweep_idx": 208,
-    "last_lo_sweep_idx": 541
+    "last_hi_sweep_idx": 204,
+    "last_lo_sweep_idx": 537
   }
 }
